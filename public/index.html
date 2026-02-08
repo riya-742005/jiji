@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiji - Your AI Friend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="jiji-container">
+        <!-- Jiji Card -->
+        <div class="jiji-card">
+            <!-- Header -->
+            <div class="jiji-header">
+                <h1 class="jiji-title">Jiji</h1>
+                <p class="jiji-subtitle">Your AI Friend</p>
+            </div>
+
+            <!-- Avatar -->
+            <div class="avatar-section">
+                <div class="avatar">👩‍💼</div>
+            </div>
+
+            <!-- Search Box -->
+            <div class="jiji-search">
+                <input 
+                    type="text" 
+                    id="queryInput" 
+                    class="jiji-input" 
+                    placeholder="Explain RAG"
+                    autocomplete="off"
+                />
+                <button id="searchBtn" class="jiji-send-btn">➤</button>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loading" class="jiji-loading hidden">
+                <div class="spinner"></div>
+                <p>Searching...</p>
+            </div>
+
+            <!-- Error State -->
+            <div id="errorContainer" class="jiji-error hidden"></div>
+
+            <!-- Jiji Says Section -->
+            <section id="resultsSection" class="jiji-says hidden">
+                <h3 class="jiji-says-title">Jiji says</h3>
+                
+                <!-- Answer Box -->
+                <div id="answerBox" class="jiji-answer"></div>
+
+                <!-- Resources -->
+                <div id="resourcesGrid" class="jiji-resources"></div>
+
+                <!-- No Results -->
+                <div id="noResults" class="no-results hidden">
+                    <p>Try searching for: RAG, LLM, Embedding, NLP, Database, or Security</p>
+                </div>
+            </section>
+
+            <!-- Search Options -->
+            <div class="jiji-options">
+                <label class="option-label">Show:</label>
+                <select id="limitSelect" class="limit-select">
+                    <option value="3">3</option>
+                    <option value="5" selected>5</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <!-- Sample Queries -->
+            <div class="jiji-samples">
+                <button class="sample-btn" data-query="Explain RAG">Explain RAG</button>
+                <button class="sample-btn" data-query="What is LLM">What is LLM</button>
+                <button class="sample-btn" data-query="Vector embeddings">Vector embeddings</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
